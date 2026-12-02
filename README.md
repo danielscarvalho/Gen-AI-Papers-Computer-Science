@@ -3,6 +3,22 @@
 - Computer Science
 - AI
 
+## Reading
+
+Self-study
+
+- Papers
+- Books online
+
+   What Is ChatGPT Doing … and Why Does It Work?, Wolfram
+   - https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/
+
+   Intro to ML, Bernard
+   - https://www.wolfram.com/language/introduction-machine-learning/
+
+   Intro to Statistical Learning
+   - https://www.statlearning.com/
+
 Reading list and lecture material on **generative AI and Large Language Models (LLMs)** for a Computer Science class.
 
 The repository holds ten papers that trace the path from the Transformer to today's training, alignment and adaptation techniques, plus a 20-slide lecture deck built from them and from four reference books.
