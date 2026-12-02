@@ -1,5 +1,8 @@
 # AI-Papers
 
+- Computer Science
+- AI
+
 Reading list and lecture material on **generative AI and Large Language Models (LLMs)** for a Computer Science class.
 
 The repository holds ten papers that trace the path from the Transformer to today's training, alignment and adaptation techniques, plus a 20-slide lecture deck built from them and from four reference books.
