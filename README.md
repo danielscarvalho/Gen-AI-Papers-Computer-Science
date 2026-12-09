@@ -21,7 +21,7 @@ Self-study
 
 Reading list and lecture material on **generative AI and Large Language Models (LLMs)** for a Computer Science class.
 
-The `papers/` folder holds fourteen papers that trace the path from the Transformer to today's training, alignment, reasoning and adaptation techniques. Two lecture decks are built from them: a 20-slide overview of LLMs, and a 17-slide follow-up on four papers that shaped them.
+The `papers/` folder holds fourteen papers that trace the path from the Transformer to today's training, alignment, reasoning and adaptation techniques. Four lecture decks are built from them and from current industry sources: an overview of LLMs, four papers that shaped them, AI trends for 2026–2027, and AI assistants for business and coding.
 
 ## Contents
 
@@ -32,6 +32,10 @@ The `papers/` folder holds fourteen papers that trace the path from the Transfor
 ├── LLM-Generative-AI-Models.pdf
 ├── Four-Papers-That-Shaped-LLMs.pptx    # lecture 2 (17 slides)
 ├── Four-Papers-That-Shaped-LLMs.pdf
+├── AI-Trends-2026-2027.pptx             # lecture 3 (18 slides)
+├── AI-Trends-2026-2027.pdf
+├── AI-Assistants-Business-Coding.pptx   # lecture 4 (20 slides)
+├── AI-Assistants-Business-Coding.pdf
 └── papers/                              # the source papers (PDF)
 ```
 
@@ -43,6 +47,10 @@ The `papers/` folder holds fourteen papers that trace the path from the Transfor
 | [`LLM-Generative-AI-Models.pdf`](LLM-Generative-AI-Models.pdf) | PDF export of lecture 1 |
 | [`Four-Papers-That-Shaped-LLMs.pptx`](Four-Papers-That-Shaped-LLMs.pptx) | Lecture 2, 17 slides: *Four Papers That Shaped LLMs: scaling, sparsity, reasoning and alignment* |
 | [`Four-Papers-That-Shaped-LLMs.pdf`](Four-Papers-That-Shaped-LLMs.pdf) | PDF export of lecture 2 |
+| [`AI-Trends-2026-2027.pptx`](AI-Trends-2026-2027.pptx) | Lecture 3, 18 slides: *AI Trends 2026–2027: agents, governance and inference everywhere* |
+| [`AI-Trends-2026-2027.pdf`](AI-Trends-2026-2027.pdf) | PDF export of lecture 3 |
+| [`AI-Assistants-Business-Coding.pptx`](AI-Assistants-Business-Coding.pptx) | Lecture 4, 20 slides: *AI Assistants at Work: business and coding, agents, local tools and MCP* |
+| [`AI-Assistants-Business-Coding.pdf`](AI-Assistants-Business-Coding.pdf) | PDF export of lecture 4 |
 
 ### Papers
 
@@ -114,6 +122,58 @@ A follow-up lecture in the same format, built from four papers: Mixture of Exper
 | 16 | How the four ideas fit together | all four |
 | 17 | References | |
 
+## Lecture 3: AI Trends 2026–2027
+
+What consultancies forecast, what frontier labs ship, and two opposite bets on running large models cheaply.
+
+| # | Slide | Main sources |
+|---|---|---|
+| 1 | AI Trends 2026–2027 | |
+| 2 | Three lenses on the same shift | all sources |
+| 3 | IBM: the next ten years of AI | IBM Think |
+| 4 | PwC: five predictions for 2027 | PwC |
+| 5 | Deloitte Tech Trends 2026 | Deloitte |
+| 6 | KPMG AI Pulse: agents reach production | KPMG |
+| 7 | Where the four firms agree | IBM; PwC; Deloitte; KPMG |
+| 8 | OpenAI: scale, speed and agents | OpenAI |
+| 9 | xAI: Grok inside SpaceX | xAI |
+| 10 | What both labs are betting on | OpenAI; xAI |
+| 11 | The real bottleneck: moving weights | Taalas; Deloitte |
+| 12 | Taalas: the model becomes the chip | Taalas |
+| 13 | Taalas HC1: a hard-wired Llama | Taalas |
+| 14 | Colibrì: a 744B model on a normal PC | Colibrì |
+| 15 | Colibrì in practice: tricks and speeds | Colibrì |
+| 16 | Two opposite bets | Taalas; Colibrì |
+| 17 | What this means for computer scientists | synthesis |
+| 18 | References | |
+
+## Lecture 4: AI Assistants at Work
+
+How an LLM becomes an agent, how MCP connects agents to tools, and how today's assistants use local tools, MCP and graphical interfaces. Main reference: Grootendorst & Alammar, *An Illustrated Guide to AI Agents* (O'Reilly, 2026).
+
+| # | Slide | Main sources |
+|---|---|---|
+| 1 | AI Assistants at Work | |
+| 2 | From chatbots to agents | Grootendorst & Alammar |
+| 3 | The augmented LLM | Grootendorst & Alammar |
+| 4 | The agent loop | Grootendorst & Alammar |
+| 5 | Memory | Grootendorst & Alammar; GitHub; xAI |
+| 6 | An agent in 20 lines (Python) | written for the lecture |
+| 7 | MCP: a USB port for AI tools | MCP; Anthropic |
+| 8 | MCP in 2026: from project to infrastructure | Anthropic; VentureBeat |
+| 9 | Wolfram via MCP: curated data and exact algorithms | Wolfram Research |
+| 10 | Example: an agent asks Wolfram | Wolfram MCP (live calls) |
+| 11 | Anthropic Claude Code on desktop | Anthropic |
+| 12 | GitHub Copilot | GitHub |
+| 13 | Cursor | Cursor; press |
+| 14 | Grok Bot | xAI; press |
+| 15 | Four assistants side by side | product sources |
+| 16 | Three ways to give an agent hands | product sources |
+| 17 | Why local tools matter | product sources |
+| 18 | Risks and guardrails | MCP; SerpApi |
+| 19 | Trends to watch | synthesis |
+| 20 | References | |
+
 ## Suggested reading order
 
 1. **Architecture:** Attention Is All You Need → Sparsely-Gated Mixture of Experts → FlashAttention → Mixture of Experts in LLMs (review)
@@ -125,10 +185,27 @@ A follow-up lecture in the same format, built from four papers: Mixture of Exper
 
 ## Reference books
 
+- Grootendorst, M. & Alammar, J. (2026). *An Illustrated Guide to AI Agents: Concepts and Code for Building Agents with LLMs, Tools, and Memory*. O'Reilly Media.
+
 - Russell, S. & Norvig, P. (2021). *Artificial Intelligence: A Modern Approach* (4th ed.). Pearson.
 - Wolfram, S. (2023). *What Is ChatGPT Doing … and Why Does It Work?* Wolfram Media.
 - Bernard, E. (2021). *Introduction to Machine Learning*. Wolfram Media.
 - James, G., Witten, D., Hastie, T. & Tibshirani, R. (2021). *An Introduction to Statistical Learning* (2nd ed.). Springer.
+
+## Industry and product sources (lectures 3 and 4)
+
+- IBM Think: [O futuro da IA](https://www.ibm.com/br-pt/think/insights/artificial-intelligence-future)
+- PwC: [2027 AI business predictions](https://www.pwc.com/us/en/services/ai/ai-predictions.html)
+- Deloitte: [Tech Trends 2026](https://www.deloitte.com/us/en/about/press-room/deloitte-tech-trends-2026.html)
+- KPMG: [AI Quarterly Pulse Survey](https://kpmg.com/us/en/articles/2025/ai-quarterly-pulse-survey)
+- OpenAI: [DevDay 2026 Recap](https://openai.com/index/devday-2026-recap/)
+- xAI: [News](https://x.ai/news) · [Introducing Grok Bot](https://x.ai/news/introducing-grok-bot)
+- Taalas: [The path to ubiquitous AI](https://taalas.com/the-path-to-ubiquitous-ai/)
+- Colibrì: [github.com/JustVugg/colibri](https://github.com/JustVugg/colibri) · [website](https://justvugg.github.io/colibri/)
+- Claude Code: [Desktop documentation](https://code.claude.com/docs/en/desktop)
+- GitHub Copilot: [Enhance agent mode with MCP](https://docs.github.com/en/enterprise-cloud@latest/copilot/tutorials/enhance-agent-mode-with-mcp)
+- Model Context Protocol: [modelcontextprotocol.io](https://modelcontextprotocol.io) · [Joins the Agentic AI Foundation](https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/)
+- Wolfram: [MCP for Wolfram Language and Wolfram|Alpha](https://www.wolfram.com/artificial-intelligence/mcp/)
 
 ## Papers on arXiv
 
@@ -148,4 +225,5 @@ A follow-up lecture in the same format, built from four papers: Mixture of Exper
 ## Notes
 
 - The papers are the property of their authors and publishers and are kept here for teaching and study. Check each paper's license before redistributing it.
-- Both decks use Verdana on a white background. Charts marked "illustrative" or "schematic" are sketches, not data from the sources.
+- All decks use Verdana on a white background. Charts marked "illustrative" or "schematic" are sketches, not data from the sources.
+- Lectures 3 and 4 describe fast-moving products and markets as of December 2026; company performance figures (Taalas, Colibrì, Grok) are the makers' own claims unless stated otherwise.
